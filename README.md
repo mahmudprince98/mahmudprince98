@@ -17,7 +17,7 @@ Focused on developing explainable AI systems for real-world visual understanding
 <td align="center" width="420">
 
 🎓 **MSc Computer Science (AI Track)**  
-*Philipps-Universität Marburg, Germany* 🇩🇪
+*Universität Passau* 🇩🇪
 
 </td>
 <td align="center" width="420">
